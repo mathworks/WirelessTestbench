@@ -20,7 +20,7 @@ ph = pi/4;
 phOff = round((2^N * ph) / (2*pi));
 ```
 
-## 2. Generate the NR Signal for the MIMO Model
+## 2. Generate the NR Signal for the Rate Converter Model
 
 Before running `nco_rfnoc_usrp_mimo.slx`, also execute the following script in the MATLAB Command Window:
 
