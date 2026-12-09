@@ -25,6 +25,6 @@ phOff = round((2^N * ph) / (2*pi));
 Before running `RateConverter_184p32_to_122p88.slx`, also execute the following script in the MATLAB Command Window:
 
 ```matlab
-genereteNR_184p32
+generateNR_184p32
 ```
 
